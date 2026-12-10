@@ -1,0 +1,6 @@
+[submodule "vendor/xtool"]
+	path = vendor/xtool
+	url = https://github.com/xtool-org/xtool.git
+[submodule "vendor/vphone-windows"]
+	path = vendor/vphone-windows
+	url = https://github.com/atomsprout/vphone-windows.git
